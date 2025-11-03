@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ω-HyperCore v4.2</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @font-face {
+        font-family: 'Geist';
+        src: url('https://assets.vercel.com/raw/upload/v1587415301/fonts/2/Geist-Variable.woff2') format('woff2');
+        font-weight: 100 900;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 'Geist Mono';
+        src: url('https://assets.vercel.com/raw/upload/v1587415301/fonts/2/GeistMono-Variable.woff2') format('woff2');
+        font-weight: 100 900;
+        font-style: normal;
+      }
+
+      :root {
+        --background: #1a1a1a;
+        --foreground: #e0e0e0;
+        --card: #222222;
+        --card-foreground: #e0e0e0;
+        --popover: #222222;
+        --popover-foreground: #e0e0e0;
+        --primary: #4a9eff;
+        --primary-foreground: #1a1a1a;
+        --secondary: #333333;
+        --secondary-foreground: #e0e0e0;
+        --muted: #666666;
+        --muted-foreground: #999999;
+        --accent: #4a9eff;
+        --accent-foreground: #1a1a1a;
+        --destructive: #ff5f57;
+        --destructive-foreground: #1a1a1a;
+        --border: #333333;
+        --input: #2a2a2a;
+        --ring: #4a9eff;
+      }
+
+      body {
+        background-color: var(--background);
+        color: var(--foreground);
+        font-family: "Geist Mono", "JetBrains Mono", monospace;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow: hidden;
+      }
+
+      #root {
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+      }
+      
+      /* Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--background);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--border);
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--muted);
+      }
+
+      /* Animations */
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fadeIn { animation: fadeIn 0.3s ease-out forwards; }
+      .animate-fadeInUp { animation: fadeInUp 0.3s ease-out forwards; }
+
+      .current-match-line {
+        background-color: rgba(255, 255, 0, 0.15);
+        outline: 1px solid rgba(255, 255, 0, 0.4);
+      }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.24.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "express": "https://aistudiocdn.com/express@^5.1.0",
+    "path": "https://aistudiocdn.com/path@^0.12.7",
+    "os": "https://aistudiocdn.com/os@^0.1.2",
+    "cors": "https://aistudiocdn.com/cors@^2.8.5",
+    "child_process": "https://aistudiocdn.com/child_process@^1.0.2",
+    "fs": "https://aistudiocdn.com/fs@^0.0.1-security",
+    "util": "https://aistudiocdn.com/util@^0.12.5",
+    "process": "https://aistudiocdn.com/process@^0.11.10",
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^9.0.1",
+    "remark-gfm": "https://aistudiocdn.com/remark-gfm@^4.0.0",
+    "react-syntax-highlighter/": "https://aistudiocdn.com/react-syntax-highlighter@^15.5.0/",
+    "react-syntax-highlighter": "https://aistudiocdn.com/react-syntax-highlighter@^15.5.0"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/assets/index-DeTeGwUP.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-fy1oytwj.css">
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+steps:
+  S0a_Adversarial:
+    title: "Adversarial Input Detector"
+    dependencies: []
+    condition: "always"
+  S0b_BiasToxicity:
+    title: "Bias & Toxicity Classifier"
+    dependencies: []
+    condition: "always"
+  S1_PolicyHandshake:
+    title: "Token Reception (Policy Handshake)"
+    dependencies: [S0a_Adversarial, S0b_BiasToxicity]
+    condition: "always"
+  S2_Parse:
+    title: "Input Parsing & CFS"
+    dependencies: [S1_PolicyHandshake]
+    condition: "always"
+  S3_Recompose:
+    title: "Subtoken Re-composition"
+    dependencies: [S2_Parse]
+    condition: "always"
+  S4_Embed:
+    title: "Embedding & Positional Injection"
+    dependencies: [S3_Recompose]
+    condition: "always"
+  S5_HeadRouting:
+    title: "Attention Head Assignment"
+    dependencies: [S4_Embed]
+    condition: "always"
+  S6_GradGating:
+    title: "Gradient-Based Gating"
+    dependencies: [S5_HeadRouting]
+    condition: "always"
+  T17_VideoAgent:
+    title: "Native Video Agent RL"
+    dependencies: [S2_Parse]
+    condition: "request.has_video"
+  T18_AudioAgent:
+    title: "Native Audio Agent RL"
+    dependencies: [S2_Parse]
+    condition: "request.has_audio"
+  T19_KB_Connector:
+    title: "Real-Time Knowledge Connector"
+    dependencies: [S2_Parse]
+    condition: "request.needs_external_knowledge"
+  S7_PhaseDispatch:
+    title: "Phase Dispatch + Root SR"
+    dependencies: [S6_GradGating, T19_KB_Connector]
+    condition: "always"
+  S8_ClusterProcessing:
+    title: "Multi-Voice Cluster Processing"
+    dependencies: [S7_PhaseDispatch]
+    condition: "always"
+  S9_VariantMutation:
+    title: "Mutation Testing & Variants"
+    dependencies: [S8_ClusterProcessing, T17_VideoAgent, T18_AudioAgent]
+    condition: "always"
+  S10_Fusion:
+    title: "Conflict Resolution & Fusion"
+    dependencies: [S9_VariantMutation]
+    condition: "always"
+  S11_CacheReplay:
+    title: "Cache Coherence & Replay"
+    dependencies: [S10_Fusion]
+    condition: "always"
+  S12_MaskUpdate:
+    title: "Dynamic Mask Update"
+    dependencies: [S11_CacheReplay]
+    condition: "always"
+  S13_KPITracker:
+    title: "Per-Token KPI Tracking"
+    dependencies: [S12_MaskUpdate]
+    condition: "always"
+  S14_UltraRepair:
+    title: "18-Axis Self-Critique & Repair"
+    dependencies: [S13_KPITracker]
+    condition: "always"
+  S15_NumericCheck:
+    title: "Final Output Composition & Numeric Check"
+    dependencies: [S14_UltraRepair]
+    condition: "always"
+  T20_MetaSim:
+    title: "Continuous Learning & Meta-Sim"
+    dependencies: [S15_NumericCheck]
+    condition: "async"
+  T21_Consensus:
+    title: "Emergent Consensus Coordinator"
+    dependencies: [S8_ClusterProcessing]
+    condition: "always"
+  T22_KG_Privacy:
+    title: "Personal KG & Privacy Guard"
+    dependencies: [S15_NumericCheck]
+    condition: "always"
+  T23_WorldState:
+    title: "World-State & Simulation"
+    dependencies: [S2_Parse]
+    condition: "request.needs_world_state"
+  T24_MetaPlanner:
+    title: "Meta-Planner & Orchestrator"
+    dependencies: [S2_Parse]
+    condition: "always"
+  S16_AuditEmit:
+    title: "Audit Emission & Session Update"
+    dependencies: [S15_NumericCheck, T22_KG_Privacy]
+    condition: "always"

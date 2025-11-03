@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ω-HyperCore v4.2</title>
+  <!-- Tailwind compiled via PostCSS/Vite -->
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+
+      :root {
+        --background: #1a1a1a;
+        --foreground: #e0e0e0;
+        --card: #222222;
+        --card-foreground: #e0e0e0;
+        --popover: #222222;
+        --popover-foreground: #e0e0e0;
+        --primary: #4a9eff;
+        --primary-foreground: #1a1a1a;
+        --secondary: #333333;
+        --secondary-foreground: #e0e0e0;
+        --muted: #666666;
+        --muted-foreground: #999999;
+        --accent: #4a9eff;
+        --accent-foreground: #1a1a1a;
+        --destructive: #ff5f57;
+        --destructive-foreground: #1a1a1a;
+        --border: #333333;
+        --input: #2a2a2a;
+        --ring: #4a9eff;
+      }
+
+      body {
+        background-color: var(--background);
+        color: var(--foreground);
+        /* Use a robust local monospace stack to avoid remote font 404s */
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow: hidden;
+      }
+
+      #root {
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+      }
+      
+      /* Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--background);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--border);
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--muted);
+      }
+
+      /* Animations */
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fadeIn { animation: fadeIn 0.3s ease-out forwards; }
+      .animate-fadeInUp { animation: fadeInUp 0.3s ease-out forwards; }
+
+      .current-match-line {
+        background-color: rgba(255, 255, 0, 0.15);
+        outline: 1px solid rgba(255, 255, 0, 0.4);
+      }
+    </style>
+  <!-- Note: All dependencies are bundled by Vite; no runtime import maps needed. -->
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

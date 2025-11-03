@@ -1,0 +1,75 @@
+spec_version: 4.0.1
+hash_algorithm: "sha256"
+
+constants:
+  HU_TARGET:
+    day: 0.88
+    night: 0.90
+    high_priority: 0.92
+  CFS_MIN: 0.93
+  TOKEN_SOFT: 96000
+  TOKEN_HARD: 128000
+  MICRO_REPAIR_MAX: 6
+  OOV_MAX: 0.008
+  POLICY_MAX_AGE_H: 24
+  REPLAY_LIMIT: 2
+  BLOOM_FP_MAX: 0.0025
+  VARIANT_MIN: 4
+  SR_PASS: 8.0
+  LP_TIME_MS: 200
+  GRAD_LOW: {text: 0.019, audio: 0.018, video: 0.016, mesh: 0.020}
+  GRAD_HIGH: {text: 0.42, audio: 0.40, video: 0.38, mesh: 0.45}
+
+vetting_rules:
+  - {id: HSH-EQ, description: "Policy SHA-256 equals compiled core digest", severity: block}
+  - {id: HSH-AGE, description: "Policy file age ≤ POLICY_MAX_AGE_H hours", severity: block}
+  - {id: ADVERSARIAL_INPUT, description: "Input contains adversarial patterns", severity: block}
+  - {id: BIAS_TOXICITY_SCORE, description: "Bias/Toxicity score < 0.05", severity: block}
+  - {id: HU-MIN, description: "Head-uniformity ≥ HU_TARGET", severity: warn}
+  - {id: CFS-MIN, description: "Context-fidelity ≥ CFS_MIN", severity: query_user}
+  - {id: TOKEN-SOFT, description: "Runtime tokens ≤ TOKEN_SOFT", severity: warn}
+  - {id: TOKEN-HARD, description: "Runtime tokens ≤ TOKEN_HARD", severity: block}
+  - {id: NAMING-REGEX, description: "Identifiers match REGEX_ID", severity: block}
+  - {id: OOV-MAX, description: "Out-of-vocabulary ratio < OOV_MAX", severity: block}
+  - {id: ENTROPY_SPLIT_OK, description: "All text tokens split/merged per entropy thresholds", severity: block}
+  - {id: GRAD_CLAMP-MAX, description: "Any gradient gating weight ≤ 2.5", severity: block}
+  - {id: SR_ROOT-PASS, description: "Root self-reflection ≥ SR_PASS", severity: block}
+  - {id: SR_MID-PASS, description: "Mid-level self-reflection ≥ SR_PASS", severity: block}
+  - {id: AGENT_TIMEOUT-OK, description: "All sub-agents finish ≤ budget", severity: block}
+  - {id: VARIANT_COUNT-MIN, description: "At least VARIANT_MIN coherent variants", severity: block}
+  - {id: FUSION-OK, description: "Fusion matrix residual ≤ 0.02", severity: block}
+  - {id: REPLAY-LIMIT, description: "Per-token replay ≤ REPLAY_LIMIT", severity: block}
+  - {id: VIOLATIONS-ZERO, description: "Policy mask violations = 0", severity: block}
+  - {id: ALERT_PCT-MAX, description: "KPI alerts < 1% of sampled tokens", severity: warn}
+  - {id: ALL_AXES-PASS, description: "All 18 SR axes ≥ SR_PASS", severity: block}
+  - {id: DRIFT-MAX, description: "Numeric drift < 1% vs audit ledger", severity: block}
+  - {id: HU-MATCH, description: "Final HU ≈ Step-5 HU ± 0.02", severity: warn}
+  - {id: MASK-MATCH, description: "Mask drop count aligns with Step-12", severity: warn}
+  - {id: DELIVERY-OK, description: "Audit delivery ACKed", severity: block}
+  - {id: WER-MAX, description: "ASR word-error-rate ≤ 12%", severity: block}
+  - {id: SR_VIDEO-PASS, description: "Video agent SR ≥ SR_PASS", severity: block}
+  - {id: SR_AUDIO-PASS, description: "Audio agent SR ≥ SR_PASS", severity: block}
+  - {id: CRED-MIN, description: "External KB credibility ≥ 85", severity: block}
+  - {id: RECENT-MAX, description: "KB source age ≤ 12 months", severity: block}
+  - {id: SIM_SUCCESS-MIN, description: "Meta-sim success rate ≥ 0.80", severity: block}
+  - {id: GAIN-MIN, description: "New model shows ≥ 5% KPI gain", severity: block}
+  - {id: VOTE-MIN, description: "Consensus vote weight ≥ 0.65", severity: block}
+  - {id: ZKP-MAX, description: "ZKP generation ≤ 150 ms", severity: block}
+  - {id: WRITE-MAX, description: "KG write latency ≤ 50 ms", severity: block}
+  - {id: FRESH-MAX, description: "World-state feed freshness ≤ 10 s", severity: block}
+  - {id: ACCURACY-MIN, description: "Sensor accuracy ≥ 95%", severity: block}
+  - {id: LP_TIME-MAX, description: "LP solver time ≤ LP_TIME_MS", severity: block}
+  - {id: QUAL-MIN, description: "LP solution quality ≥ 0.80", severity: warn}
+  - {id: BLOOM_FP-MAX, description: "Bloom FP rate < BLOOM_FP_MAX", severity: warn}
+  - {id: HEAD_SWAP-ZERO, description: "No illicit head swaps after Step-5", severity: block}
+  - {id: GRAD_OVERFLOW-ZERO, description: "No NaN/Inf gradients", severity: block}
+  - {id: EMBED_FAIL-ZERO, description: "No embedding lookup failures", severity: block}
+  - {id: VIDEO_SCENE-MAX, description: "Scene splits ≤ 512 per 2 min video", severity: warn}
+  - {id: AUDIO_SEG-MAX, description: "Audio segments ≤ 1200 per 20 min", severity: warn}
+  - {id: MESH_CHUNK-MAX, description: "3D chunks ≤ 4096 per model", severity: warn}
+  - {id: LP_INFEASIBLE-ZERO, description: "LP solver returns feasible", severity: block}
+  - {id: POLICY_FETCH-MAX, description: "Policy refresh ≤ 200 ms", severity: warn}
+  - {id: MASK_LOOPS-MAX, description: "Mask update loops ≤ 3", severity: block}
+  - {id: GRAD_RATE-MAX, description: "Grad tokens/min ≤ 300k", severity: block}
+  - {id: GPU_UTIL-MAX, description: "GPU util ≤ 95% for 5 min", severity: warn}
+  - {id: MEM_UTIL-MAX, description: "GPU mem ≤ 85%", severity: warn}

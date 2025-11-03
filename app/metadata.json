@@ -1,0 +1,5 @@
+{
+  "name": "Ω-HyperCore v4.2: Autonomous Execution Runtime",
+  "description": "A web interface to simulate the Ω-HyperCore Autonomous Execution Runtime (AER). Users can input a high-level goal, and the AI will generate a detailed execution plan. After human review and approval, the system simulates the execution of this plan, providing real-time monitoring and feedback.",
+  "requestFramePermissions": []
+}

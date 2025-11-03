@@ -1,0 +1,4 @@
+overrides:
+  CFS_MIN: 0.935
+  HU_TARGET:
+    day: 0.885

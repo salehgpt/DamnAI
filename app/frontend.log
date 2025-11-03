@@ -1,0 +1,1197 @@
+
+> omega-hypercore-v4-2-autonomous-execution-runtime@0.0.1 dev
+> node dev.mjs
+
+
+  ===================================================================
+  ✅ Ω-HyperCore Local Execution Server is RUNNING on port 3001
+  -------------------------------------------------------------------
+  ➡️  Working Directory: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)
+  -------------------------------------------------------------------
+  This server will now execute commands and system automation scripts
+  from the web UI. Keep this terminal window open.
+  To stop the server, press CTRL+C.
+  ===================================================================
+  
+(node:33460) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+
+> omega-hypercore-v4-2-autonomous-execution-runtime@0.0.1 client
+> vite
+
+
+  VITE v6.4.1  ready in 177 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://192.168.1.4:3000/
+10:49:17 PM [vite] (client) Pre-transform error: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx: Unexpected token (2145:2)
+
+  2143 |
+  2144 | const App: React.FC = () => {
+> 2145 |   const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+       |   ^
+  2146 |   const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147 |   const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+  2148 |
+  Plugin: vite:react-babel
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:2145:2
+  2143|  
+  2144|  const App: React.FC = () => {
+  2145|    const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+     |    ^
+  2146|    const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147|    const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+10:49:46 PM [vite] Internal server error: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx: Unexpected token (2145:2)
+
+  2143 |
+  2144 | const App: React.FC = () => {
+> 2145 |   const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+       |   ^
+  2146 |   const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147 |   const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+  2148 |
+  Plugin: vite:react-babel
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:2145:2
+  2143|  
+  2144|  const App: React.FC = () => {
+  2145|    const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+     |    ^
+  2146|    const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147|    const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+      at constructor (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:367:19)
+      at TypeScriptParserMixin.raise (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6624:19)
+      at TypeScriptParserMixin.unexpected (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6644:16)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11508:22)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4793:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9839:20)
+      at TypeScriptParserMixin.parseExpressionBase (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10844:39
+      at TypeScriptParserMixin.allowInAnd (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12500:12)
+      at TypeScriptParserMixin.parseExpression (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10844:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4661:31)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4740:36)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4727:32)
+      at TypeScriptParserMixin.jsxParseElement (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4778:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4788:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9828:39
+      at TypeScriptParserMixin.tryParse (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6932:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9828:18)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10864:39
+      at TypeScriptParserMixin.allowInAnd (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12500:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10864:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12567:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11747:28)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11395:23)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4793:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9839:20)
+10:49:47 PM [vite] Internal server error: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx: Unexpected token (2145:2)
+
+  2143 |
+  2144 | const App: React.FC = () => {
+> 2145 |   const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+       |   ^
+  2146 |   const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147 |   const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+  2148 |
+  Plugin: vite:react-babel
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:2145:2
+  2143|  
+  2144|  const App: React.FC = () => {
+  2145|    const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+     |    ^
+  2146|    const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147|    const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+      at constructor (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:367:19)
+      at TypeScriptParserMixin.raise (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6624:19)
+      at TypeScriptParserMixin.unexpected (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6644:16)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11508:22)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4793:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9839:20)
+      at TypeScriptParserMixin.parseExpressionBase (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10844:39
+      at TypeScriptParserMixin.allowInAnd (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12500:12)
+      at TypeScriptParserMixin.parseExpression (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10844:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4661:31)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4740:36)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4727:32)
+      at TypeScriptParserMixin.jsxParseElement (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4778:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4788:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9828:39
+      at TypeScriptParserMixin.tryParse (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6932:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9828:18)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10864:39
+      at TypeScriptParserMixin.allowInAnd (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12500:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10864:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12567:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11747:28)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11395:23)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4793:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9839:20)
+10:49:48 PM [vite] Internal server error: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx: Unexpected token (2145:2)
+
+  2143 |
+  2144 | const App: React.FC = () => {
+> 2145 |   const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+       |   ^
+  2146 |   const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147 |   const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+  2148 |
+  Plugin: vite:react-babel
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:2145:2
+  2143|  
+  2144|  const App: React.FC = () => {
+  2145|    const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+     |    ^
+  2146|    const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147|    const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+      at constructor (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:367:19)
+      at TypeScriptParserMixin.raise (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6624:19)
+      at TypeScriptParserMixin.unexpected (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6644:16)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11508:22)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4793:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9839:20)
+      at TypeScriptParserMixin.parseExpressionBase (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10844:39
+      at TypeScriptParserMixin.allowInAnd (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12500:12)
+      at TypeScriptParserMixin.parseExpression (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10844:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4661:31)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4740:36)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4727:32)
+      at TypeScriptParserMixin.jsxParseElement (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4778:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4788:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9828:39
+      at TypeScriptParserMixin.tryParse (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6932:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9828:18)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10864:39
+      at TypeScriptParserMixin.allowInAnd (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12500:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10864:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12567:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11747:28)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11395:23)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4793:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9839:20)
+10:49:49 PM [vite] Internal server error: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx: Unexpected token (2145:2)
+
+  2143 |
+  2144 | const App: React.FC = () => {
+> 2145 |   const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+       |   ^
+  2146 |   const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147 |   const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+  2148 |
+  Plugin: vite:react-babel
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:2145:2
+  2143|  
+  2144|  const App: React.FC = () => {
+  2145|    const [appState, setAppState] = useState<AppState>(AppState.WORKING_DIRECTORY_SELECTION);
+     |    ^
+  2146|    const [workingDirectory, setWorkingDirectory] = useState<string | null>(null);
+  2147|    const [availableModels, setAvailableModels] = useState<string[]>([]); // ADD THIS LINE
+      at constructor (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:367:19)
+      at TypeScriptParserMixin.raise (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6624:19)
+      at TypeScriptParserMixin.unexpected (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6644:16)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11508:22)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4793:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9839:20)
+      at TypeScriptParserMixin.parseExpressionBase (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10844:39
+      at TypeScriptParserMixin.allowInAnd (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12500:12)
+      at TypeScriptParserMixin.parseExpression (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10844:17)
+      at TypeScriptParserMixin.jsxParseExpressionContainer (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4661:31)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4740:36)
+      at TypeScriptParserMixin.jsxParseElementAt (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4727:32)
+      at TypeScriptParserMixin.jsxParseElement (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4778:17)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4788:19)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9828:39
+      at TypeScriptParserMixin.tryParse (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:6932:20)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9828:18)
+      at /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10864:39
+      at TypeScriptParserMixin.allowInAnd (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12500:12)
+      at TypeScriptParserMixin.parseMaybeAssignAllowIn (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10864:17)
+      at TypeScriptParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:12567:17)
+      at TypeScriptParserMixin.parseParenAndDistinguishExpression (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11747:28)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11395:23)
+      at TypeScriptParserMixin.parseExprAtom (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:4793:20)
+      at TypeScriptParserMixin.parseExprSubscripts (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11145:23)
+      at TypeScriptParserMixin.parseUpdate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11130:21)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:11110:23)
+      at TypeScriptParserMixin.parseMaybeUnary (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9890:18)
+      at TypeScriptParserMixin.parseMaybeUnaryOrPrivate (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10963:61)
+      at TypeScriptParserMixin.parseExprOps (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10968:23)
+      at TypeScriptParserMixin.parseMaybeConditional (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10945:23)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:10895:21)
+      at TypeScriptParserMixin.parseMaybeAssign (/Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/node_modules/@babel/parser/lib/index.js:9839:20)
+10:55:21 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+10:55:39 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+10:59:55 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+10:59:56 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:00:05 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:00:22 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:00:30 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:05:04 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:10 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:12 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:12 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+      at async viteTransformMiddleware (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:37254:24)
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:16 PM [vite] (client) page reload App.tsx
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:17 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:05:17 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:22 PM [vite] (client) page reload App.tsx
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:32 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:32 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+      at async viteTransformMiddleware (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:37254:24)
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:36 PM [vite] (client) page reload App.tsx
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:37 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:05:37 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:38 PM [vite] (client) page reload src/utils/featureFlags.ts
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:39 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:05:39 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:46 PM [vite] (client) page reload src/styles/visual-enhancements.css
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:47 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Additional styles for Warp-like interface */
+11:05:47 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+      at async viteTransformMiddleware (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:37254:24)
+11:05:48 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:05:48 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:05:48 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:02 PM [vite] (client) page reload UI_TRANSFORMATION_STATUS.md
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:03 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:06:03 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:21 PM [vite] (client) page reload ANIMATION_GOVERNANCE.md
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:22 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:06:22 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:30 PM [vite] (client) page reload App.tsx
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:31 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:06:31 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:31 PM [vite] (client) page reload App.tsx
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:33 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:06:33 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:33 PM [vite] (client) page reload App.tsx
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:35 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:06:35 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:36 PM [vite] (client) page reload App.tsx
+11:06:36 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:06:36 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:06:52 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:06:52 PM [vite] (client) page reload App.tsx
+11:06:52 PM [vite] Internal server error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+      at TransformPluginContext._formatLog (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42528:41)
+      at TransformPluginContext.error (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42525:16)
+      at normalizeUrl (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40504:23)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40623:37
+      at async Promise.all (index 11)
+      at async TransformPluginContext.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:40550:7)
+      at async EnvironmentPluginContainer.transform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:42323:18)
+      at async loadAndTransform (file:///Users/ryansaleh/Downloads/%CF%89-hypercore-v4.2_-autonomous-execution-runtime%20(1)/node_modules/vite/dist/node/chunks/dep-D4NMHUTW.js:35739:27)
+11:06:52 PM [vite] (client) Pre-transform error: Failed to resolve import "./components/TokenStream" from "App.tsx". Does the file exist?
+  Plugin: vite:import-analysis
+  File: /Users/ryansaleh/Downloads/ω-hypercore-v4.2_-autonomous-execution-runtime (1)/App.tsx:12:48
+  11 |  import { vscDarkPlus } from "react-syntax-highlighter/dist/esm/styles/prism";
+  12 |  import { SettingsModal } from "./components/SettingsModal";
+  13 |  import { TokenStream, useStreamingStatus } from "./components/TokenStream";
+     |                                                   ^
+  14 |  import "./styles.css";
+  15 |  import CommandPalette from "./components/CommandPalette";
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:08:28 PM [vite] (client) page reload components/TokenStream.tsx
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:12:28 PM [vite] (client) hmr update /components/TokenStream.tsx, /styles.css?direct, /styles.css
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:12:28 PM [vite] (client) hmr invalidate /components/TokenStream.tsx Could not Fast Refresh ("useStreamingStatus" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:12:28 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+4  |  
+5  |  /* Import animation governance styles */
+6  |  @import './src/styles/animations.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+7  |  
+8  |  /* Import visual enhancements */
+[vite:css][postcss] @import must precede all other statements (besides @charset or empty @layer)
+7  |  
+8  |  /* Import visual enhancements */
+9  |  @import './src/styles/visual-enhancements.css';
+   |  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+10 |  
+11 |  /* Additional styles for Warp-like interface */
+11:12:29 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:12:38 PM [vite] (client) hmr update /components/TokenStream.tsx, /styles.css?direct, /styles.css
+11:12:38 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:12:38 PM [vite] (client) hmr invalidate /components/TokenStream.tsx Could not Fast Refresh ("useStreamingStatus" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:12:38 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:13:23 PM [vite] (client) hmr update /components/TokenStream.tsx, /styles.css?direct, /styles.css
+11:13:23 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:13:23 PM [vite] (client) hmr invalidate /components/TokenStream.tsx Could not Fast Refresh ("useStreamingStatus" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:13:23 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:17:07 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+11:17:14 PM [vite] (client) hmr update /components/TokenStream.tsx, /styles.css?direct, /styles.css
+11:17:14 PM [vite] (client) hmr invalidate /components/TokenStream.tsx Could not Fast Refresh ("useStreamingStatus" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:17:14 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:17:20 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+11:17:20 PM [vite] (client) hmr update /components/TokenStream.tsx, /styles.css?direct, /styles.css
+11:19:43 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:20:17 PM [vite] (client) hmr update /components/TokenStream.tsx, /styles.css?direct, /styles.css
+11:20:18 PM [vite] (client) hmr invalidate /components/TokenStream.tsx Could not Fast Refresh ("useStreamingStatus" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:20:18 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:20:35 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:20:43 PM [vite] (client) hmr update /components/TokenStream.tsx, /styles.css?direct, /styles.css
+11:20:43 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:20:43 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:20:44 PM [vite] (client) hmr invalidate /components/TokenStream.tsx Could not Fast Refresh ("useStreamingStatus" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+11:20:44 PM [vite] (client) hmr update /styles.css?direct, /App.tsx, /styles.css
+11:31:13 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:33:09 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:39:12 PM [vite] (client) page reload components/GenerativeTokenArt.tsx
+11:39:12 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:39:12 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:39:12 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+11:40:43 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+11:40:50 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+11:44:06 PM [vite] (client) hmr update /App.tsx, /styles.css?direct, /styles.css
+11:59:44 PM [vite] (client) hmr update /styles.css?direct, /styles.css
+12:00:05 AM [vite] (client) hmr update /styles.css?direct, /styles.css
+12:05:59 AM [vite] (client) page reload components/WarpTerminalBlock.tsx
+12:05:59 AM [vite] (client) hmr update /styles.css?direct, /styles.css
+12:05:59 AM [vite] (client) hmr update /styles.css?direct, /styles.css

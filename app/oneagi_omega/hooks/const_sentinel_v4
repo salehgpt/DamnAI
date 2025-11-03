@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -e
+cd "$(dirname "$0")/.."
+files="boot_v4.yaml dynamic_tuning.yaml"
+
+current_boot_yaml=$(cat boot_v4.yaml)
+current_dynamic_yaml=$(cat dynamic_tuning.yaml)
+
+old_boot_yaml=$(git show HEAD:oneagi_omega/boot_v4.yaml 2>/dev/null || echo "")
+old_dynamic_yaml=$(git show HEAD:oneagi_omega/dynamic_tuning.yaml 2>/dev/null || echo "")
+
+diff_static_lines_cmd="diff <(echo \"$old_boot_yaml\" | grep -E '^(HU_TARGET:|CFS_MIN:|TOKEN_SOFT:|TOKEN_HARD:|MICRO_REPAIR_MAX:|OOV_MAX:|POLICY_MAX_AGE_H:|REPLAY_LIMIT:|BLOOM_FP_MAX:|VARIANT_MIN:|SR_PASS:|LP_TIME_MS:|GRAD_LOW:|GRAD_HIGH:)' ) <(echo \"$current_boot_yaml\" | grep -E '^(HU_TARGET:|CFS_MIN:|TOKEN_SOFT:|TOKEN_HARD:|MICRO_REPAIR_MAX:|OOV_MAX:|POLICY_MAX_AGE_H:|REPLAY_LIMIT:|BLOOM_FP_MAX:|VARIANT_MIN:|SR_PASS:|LP_TIME_MS:|GRAD_LOW:|GRAD_HIGH:)' )"
+
+eval "$diff_static_lines_cmd" > /dev/null
+if [ $? -ne 0 ]; then
+  echo "❌ CRITICAL: boot_v4.yaml (static constants) was modified. This requires a spec_version bump and full governance review." >&2
+  exit 1
+fi
+
+diff <(echo "$old_dynamic_yaml") <(echo "$current_dynamic_yaml") > /dev/null
+if [ $? -eq 0 ]; then
+  echo "INFO: dynamic_tuning.yaml is unchanged."
+else
+  echo "INFO: dynamic_tuning.yaml changed by K4 Meta-Learner or human override."
+fi
+
+echo "✅ Constant sentinel passed for core static configurations."
+exit 0
